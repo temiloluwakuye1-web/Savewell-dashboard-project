@@ -27,7 +27,7 @@ The Manager Wanted to Know:
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](<Savewell Dashboard.png>)
 
 ## Key findings
 * **States:** Ogun brings in the most (₦3,852,000, 28.4% of total savings). Osun brings in the least (₦1,380,000, 10.2%).
@@ -48,5 +48,5 @@ The Manager Wanted to Know:
 
 ## Files
 
-- [Excel workbook](Week5_Assignment_SaveWell_Kuye Temiloluwa)
+- [Excel workbook](<Week5_Assignment_SaveWell_Kuye Temiloluwa.xlsx>)
 - [Dashboard PDF](dashboard.pdf)
